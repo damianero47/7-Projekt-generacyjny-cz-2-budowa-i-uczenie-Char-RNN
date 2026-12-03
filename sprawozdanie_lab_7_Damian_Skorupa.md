@@ -1,8 +1,9 @@
-# Sprawozdanie laboratoryjne
-
 **Przedmiot:** Uczenie głębokie w systemach rozpoznawania i przetwarzania mowy
+
 **Zajęcia nr / temat:** 7 — Projekt generacyjny, część 2: budowa i uczenie Char-RNN
+
 **Autor / grupa:** Damian Skorupa / GL03
+
 **Data:** 03.12.2026
 
 ## 1. Cel ćwiczenia
@@ -35,7 +36,8 @@ Wybrano **GRU-2** (reguła: najniższa końcowa PPL; przy różnicy do 2% wygryw
 
 Wariant GRU-2 (GRU, 2 warstw(a), emb 32, hidden 128), budżet 58000 aktualizacji (6.01 epoki), walidacja co 1000 kroków, early stopping po 8 walidacjach bez poprawy. Najniższa strata walidacyjna: **1.519** (PPL 4.57) w kroku 35000; czas treningu 884 s.
 
-![Krzywe treningu i walidacji](krzywe_trening_walidacja.png)
+![Krzywe treningu i walidacji]<img width="1200" height="600" alt="krzywe_trening_walidacja" src="https://github.com/user-attachments/assets/79097e9e-4260-4361-b896-7e52f28f182d" />
+
 
 ### 3.3. Test (checkpoint best)
 
