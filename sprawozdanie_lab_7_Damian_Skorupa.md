@@ -18,6 +18,7 @@ Wytrenowanie modelu przewidującego następny znak na korpusie z lab. 6 (*Lalka*
 - **Strata i PPL:** średnia entropia krzyżowa po wszystkich pozycjach (suma strat / liczba celów, więc krótszy batch jest uwzględniony poprawnie); PPL = exp(strata). Walidacja w trybie `eval()` i `no_grad`.
 - **Ustawienia:** Adam, lr = 0.003, gradient clipping 5.0, batch treningowy 64 (`shuffle=True`, `drop_last=True`), walidacja i test bez tasowania, ziarno 0, urządzenie: cpu.
 
+## LINK DO GITHUBA https://github.com/damianero47/7-Projekt-generacyjny-cz-2-budowa-i-uczenie-Char-RNN/tree/main
 ## 3. Wyniki
 
 ### 3.1. Pilotaż
